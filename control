@@ -1,0 +1,12 @@
+Package: com.0utlier.volume15
+Name: Volume15
+Version: 1.4.0
+Architecture: iphoneos-arm64
+Description: Lock screen volume buttons, and volume and silent mode shown in the status bar.
+Author: 0utlier
+Maintainer: 0utlier
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: org.thebigboss.unlockvol, com.agent22922.unlockvol13
+Replaces: org.thebigboss.unlockvol, com.agent22922.unlockvol13
+Icon: file:///var/jb/Library/PreferenceBundles/Volume15Prefs.bundle/icon-large.png

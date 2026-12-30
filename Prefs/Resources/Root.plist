@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>Volume15</string>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Volume buttons work while the phone is locked.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Enabled</string>
+			<key>defaults</key>
+			<string>com.0utlier.volume15</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>default</key>
+			<true/>
+			<key>PostNotification</key>
+			<string>com.0utlier.volume15/changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Lock screen presses will not go below this level.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>cellClass</key>
+			<string>V15SliderCell</string>
+			<key>label</key>
+			<string></string>
+			<key>height</key>
+			<integer>84</integer>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>A tap for each step while locked, and one long buzz at the top or bottom.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Haptic Feedback</string>
+			<key>defaults</key>
+			<string>com.0utlier.volume15</string>
+			<key>key</key>
+			<string>haptic</string>
+			<key>default</key>
+			<false/>
+			<key>PostNotification</key>
+			<string>com.0utlier.volume15/changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Off: the screen stays dark. On: a volume press shows the lock screen.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Wake Screen</string>
+			<key>defaults</key>
+			<string>com.0utlier.volume15</string>
+			<key>key</key>
+			<string>wakeScreen</string>
+			<key>default</key>
+			<false/>
+			<key>PostNotification</key>
+			<string>com.0utlier.volume15/changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Status Bar</string>
+			<key>footerText</key>
+			<string>Volume and silent mode appear in the status bar instead of Apple’s pop-ups.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Status Bar Volume</string>
+			<key>defaults</key>
+			<string>com.0utlier.volume15</string>
+			<key>key</key>
+			<string>hud</string>
+			<key>default</key>
+			<true/>
+			<key>PostNotification</key>
+			<string>com.0utlier.volume15/changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>cellClass</key>
+			<string>V15TimeCell</string>
+			<key>label</key>
+			<string></string>
+			<key>height</key>
+			<integer>84</integer>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Background Color</string>
+			<key>action</key>
+			<string>pickBackgroundColor</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Dot Color</string>
+			<key>action</key>
+			<string>pickDotColor</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Reset Colors</string>
+			<key>action</key>
+			<string>resetColors</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>cellClass</key>
+			<string>V15PreviewCell</string>
+			<key>label</key>
+			<string></string>
+			<key>height</key>
+			<integer>52</integer>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>id</key>
+			<string>credits</string>
+			<key>footerText</key>
+			<string>Inspired by PoomSmart</string>
+			<key>footerAlignment</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+</dict>
+</plist>
